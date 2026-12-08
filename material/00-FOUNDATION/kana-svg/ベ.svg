@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="340" viewBox="0 0 424 340" role="img" aria-labelledby="title desc">
+<title id="title">ベ — 3 goresan</title>
+<desc id="desc">Bentuk utuh dan langkah terpisah. Biru menunjukkan goresan baru. Titik menunjukkan awal dan panah menunjukkan akhir.</desc>
+<metadata>Kaligrafi: KanjiVG © Ulrich Apel, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/030d9.svg. Modifikasi: tata letak, warna, panduan, titik dan panah.</metadata>
+<defs>
+<g id="grid"><rect x="0.5" y="0.5" width="108" height="108" fill="#fff" stroke="#bec9d9"/><path d="M54.5 1V108M1 54.5H108" fill="none" stroke="#d7dee9" stroke-dasharray="3 4"/></g>
+</defs>
+<rect width="424" height="340" fill="white"/>
+<g transform="translate(16 52) scale(1.08)">
+<use href="#grid"/><path d="M15.5,49c2.75,1.5,5.33,0.62,6.88-0.88c4-3.88,9.38-8.5,11.88-11c3.12-3.12,7.23-5.08,11.87-1.12c11.13,9.5,26.25,22.5,36.87,31.12c4.23,3.43,7.62,6.62,11.12,9.25" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M66.88,27c2.75,1.75,6,5.38,7.75,8.5" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M73.26,22.12c3.06,1.57,6.68,4.82,8.62,7.62" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><text transform="matrix(1 0 0 1 11.76 43.63)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">1</text><text transform="matrix(1 0 0 1 59.26 26)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">2</text><text transform="matrix(1 0 0 1 65.38 21.63)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">3</text></g><g font-family="sans-serif" fill="#152337">
+<text x="16" y="31" font-size="21" font-weight="700">Urutan goresan</text>
+<text x="151" y="78" font-size="16" font-weight="700">3 goresan</text>
+<text x="151" y="105" font-size="13">Titik biru = awal</text>
+<text x="151" y="126" font-size="13">Panah biru = arah akhir</text>
+<text x="151" y="147" font-size="13">Abu-abu = goresan sebelumnya</text>
+</g><g transform="translate(16 185)" data-step="1"><use href="#grid"/><path d="M15.5,49c2.75,1.5,5.33,0.62,6.88-0.88c4-3.88,9.38-8.5,11.88-11c3.12-3.12,7.23-5.08,11.87-1.12c11.13,9.5,26.25,22.5,36.87,31.12c4.23,3.43,7.62,6.62,11.12,9.25" data-stroke="1" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="15.500" cy="49.000" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 94.120,76.370 L 86.431,74.686 L 91.017,69.136 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">1</text></g><g transform="translate(148 185)" data-step="2"><use href="#grid"/><path d="M15.5,49c2.75,1.5,5.33,0.62,6.88-0.88c4-3.88,9.38-8.5,11.88-11c3.12-3.12,7.23-5.08,11.87-1.12c11.13,9.5,26.25,22.5,36.87,31.12c4.23,3.43,7.62,6.62,11.12,9.25" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M66.88,27c2.75,1.75,6,5.38,7.75,8.5" data-stroke="2" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66.880" cy="27.000" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 74.630,35.500 L 67.957,31.325 L 74.145,27.643 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">2</text></g><g transform="translate(280 185)" data-step="3"><use href="#grid"/><path d="M15.5,49c2.75,1.5,5.33,0.62,6.88-0.88c4-3.88,9.38-8.5,11.88-11c3.12-3.12,7.23-5.08,11.87-1.12c11.13,9.5,26.25,22.5,36.87,31.12c4.23,3.43,7.62,6.62,11.12,9.25" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M66.88,27c2.75,1.75,6,5.38,7.75,8.5" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M73.26,22.12c3.06,1.57,6.68,4.82,8.62,7.62" data-stroke="3" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="73.260" cy="22.120" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 81.880,29.740 L 74.832,26.234 L 80.632,21.968 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">3</text></g></svg>

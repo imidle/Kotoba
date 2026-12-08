@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="340" viewBox="0 0 424 340" role="img" aria-labelledby="title desc">
+<title id="title">ュ — 2 goresan</title>
+<desc id="desc">Bentuk utuh dan langkah terpisah. Biru menunjukkan goresan baru. Titik menunjukkan awal dan panah menunjukkan akhir.</desc>
+<metadata>Kaligrafi: KanjiVG © Ulrich Apel, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/030e5.svg. Modifikasi: tata letak, warna, panduan, titik dan panah.</metadata>
+<defs>
+<g id="grid"><rect x="0.5" y="0.5" width="108" height="108" fill="#fff" stroke="#bec9d9"/><path d="M54.5 1V108M1 54.5H108" fill="none" stroke="#d7dee9" stroke-dasharray="3 4"/></g>
+</defs>
+<rect width="424" height="340" fill="white"/>
+<g transform="translate(16 52) scale(1.08)">
+<use href="#grid"/><path d="M34.8,52.84c1.91,1.21,4.13,1.67,7.44,1.21c10.65-1.51,13.99-1.68,21.71-2.97c5.43-0.9,6.26,0.13,5.23,5.12c-1.91,9.25-3.92,19.45-5.23,27.49" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M24.5,86.21c2.21,1.21,3.84,1.73,7.34,1.21c18.54-2.79,28.95-3.12,43.52-3.12c3.02,0,5.93,0.4,8.95,0.9" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><text transform="matrix(1 0 0 1 29.13 50.5)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">1</text><text transform="matrix(1 0 0 1 20.63 81.88)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">2</text></g><g font-family="sans-serif" fill="#152337">
+<text x="16" y="31" font-size="21" font-weight="700">Urutan goresan</text>
+<text x="151" y="78" font-size="16" font-weight="700">2 goresan</text>
+<text x="151" y="105" font-size="13">Titik biru = awal</text>
+<text x="151" y="126" font-size="13">Panah biru = arah akhir</text>
+<text x="151" y="147" font-size="13">Abu-abu = goresan sebelumnya</text>
+</g><g transform="translate(16 185)" data-step="1"><use href="#grid"/><path d="M34.8,52.84c1.91,1.21,4.13,1.67,7.44,1.21c10.65-1.51,13.99-1.68,21.71-2.97c5.43-0.9,6.26,0.13,5.23,5.12c-1.91,9.25-3.92,19.45-5.23,27.49" data-stroke="1" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="34.800" cy="52.840" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 63.950,83.690 L 61.584,76.183 L 68.681,77.399 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">1</text></g><g transform="translate(148 185)" data-step="2"><use href="#grid"/><path d="M34.8,52.84c1.91,1.21,4.13,1.67,7.44,1.21c10.65-1.51,13.99-1.68,21.71-2.97c5.43-0.9,6.26,0.13,5.23,5.12c-1.91,9.25-3.92,19.45-5.23,27.49" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M24.5,86.21c2.21,1.21,3.84,1.73,7.34,1.21c18.54-2.79,28.95-3.12,43.52-3.12c3.02,0,5.93,0.4,8.95,0.9" data-stroke="2" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="24.500" cy="86.210" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 84.310,85.200 L 76.890,87.829 L 77.856,80.694 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">2</text></g></svg>

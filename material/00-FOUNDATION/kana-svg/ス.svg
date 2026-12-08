@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="340" viewBox="0 0 424 340" role="img" aria-labelledby="title desc">
+<title id="title">ス — 2 goresan</title>
+<desc id="desc">Bentuk utuh dan langkah terpisah. Biru menunjukkan goresan baru. Titik menunjukkan awal dan panah menunjukkan akhir.</desc>
+<metadata>Kaligrafi: KanjiVG © Ulrich Apel, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/030b9.svg. Modifikasi: tata letak, warna, panduan, titik dan panah.</metadata>
+<defs>
+<g id="grid"><rect x="0.5" y="0.5" width="108" height="108" fill="#fff" stroke="#bec9d9"/><path d="M54.5 1V108M1 54.5H108" fill="none" stroke="#d7dee9" stroke-dasharray="3 4"/></g>
+</defs>
+<rect width="424" height="340" fill="white"/>
+<g transform="translate(16 52) scale(1.08)">
+<use href="#grid"/><path d="M30.13,29.38c1.75,1.5,4.15,1.98,6.62,1.38c13.25-3.25,24.25-5.62,31.25-7.38c7-1.76,8.64,1.16,6.5,5.75c-11.24,24.12-28.37,45.87-53.5,57.25" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M61,57.25c11,7.38,21,17,28,28.62" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><text transform="matrix(1 0 0 1 23.63 27.75)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">1</text><text transform="matrix(1 0 0 1 65.76 55.75)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">2</text></g><g font-family="sans-serif" fill="#152337">
+<text x="16" y="31" font-size="21" font-weight="700">Urutan goresan</text>
+<text x="151" y="78" font-size="16" font-weight="700">2 goresan</text>
+<text x="151" y="105" font-size="13">Titik biru = awal</text>
+<text x="151" y="126" font-size="13">Panah biru = arah akhir</text>
+<text x="151" y="147" font-size="13">Abu-abu = goresan sebelumnya</text>
+</g><g transform="translate(16 185)" data-step="1"><use href="#grid"/><path d="M30.13,29.38c1.75,1.5,4.15,1.98,6.62,1.38c13.25-3.25,24.25-5.62,31.25-7.38c7-1.76,8.64,1.16,6.5,5.75c-11.24,24.12-28.37,45.87-53.5,57.25" data-stroke="1" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="30.130" cy="29.380" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 21.000,86.380 L 25.466,79.898 L 28.870,86.242 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">1</text></g><g transform="translate(148 185)" data-step="2"><use href="#grid"/><path d="M30.13,29.38c1.75,1.5,4.15,1.98,6.62,1.38c13.25-3.25,24.25-5.62,31.25-7.38c7-1.76,8.64,1.16,6.5,5.75c-11.24,24.12-28.37,45.87-53.5,57.25" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M61,57.25c11,7.38,21,17,28,28.62" data-stroke="2" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="61.000" cy="57.250" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 89.000,85.870 L 82.208,81.891 L 88.286,78.031 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">2</text></g></svg>

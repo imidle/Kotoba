@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-label="Kotoba">
+  <rect width="64" height="64" rx="19" fill="#6445b3"/>
+  <path d="M17 22c9 1 22 0 29-3M29 14c-3 12-3 25 1 32M39 28C33 41 24 46 18 44c-5-2-3-8 1-12 6-6 18-9 25-3 8 7 2 16-6 19" fill="none" stroke="#fff" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="13" r="3.1" fill="#ded0ff"/>
+</svg>

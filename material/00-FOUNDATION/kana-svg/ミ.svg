@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="340" viewBox="0 0 424 340" role="img" aria-labelledby="title desc">
+<title id="title">ミ — 3 goresan</title>
+<desc id="desc">Bentuk utuh dan langkah terpisah. Biru menunjukkan goresan baru. Titik menunjukkan awal dan panah menunjukkan akhir.</desc>
+<metadata>Kaligrafi: KanjiVG © Ulrich Apel, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/030df.svg. Modifikasi: tata letak, warna, panduan, titik dan panah.</metadata>
+<defs>
+<g id="grid"><rect x="0.5" y="0.5" width="108" height="108" fill="#fff" stroke="#bec9d9"/><path d="M54.5 1V108M1 54.5H108" fill="none" stroke="#d7dee9" stroke-dasharray="3 4"/></g>
+</defs>
+<rect width="424" height="340" fill="white"/>
+<g transform="translate(16 52) scale(1.08)">
+<use href="#grid"/><path d="M41.87,20c10.4,2.57,20.5,6.3,25,10.38" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M42,46.88c10.72,2.69,21.11,6.6,25.75,10.88" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M36.5,75c15.71,4.49,30.95,11,37.75,18.12" fill="none" stroke="#152337" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><text transform="matrix(1 0 0 1 34.63 19.25)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">1</text><text transform="matrix(1 0 0 1 34.38 46.13)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">2</text><text transform="matrix(1 0 0 1 31.88 71.5)" font-family="sans-serif" font-weight="700" font-size="8" fill="#0b51ab" stroke="white" stroke-width="1.8" paint-order="stroke">3</text></g><g font-family="sans-serif" fill="#152337">
+<text x="16" y="31" font-size="21" font-weight="700">Urutan goresan</text>
+<text x="151" y="78" font-size="16" font-weight="700">3 goresan</text>
+<text x="151" y="105" font-size="13">Titik biru = awal</text>
+<text x="151" y="126" font-size="13">Panah biru = arah akhir</text>
+<text x="151" y="147" font-size="13">Abu-abu = goresan sebelumnya</text>
+</g><g transform="translate(16 185)" data-step="1"><use href="#grid"/><path d="M41.87,20c10.4,2.57,20.5,6.3,25,10.38" data-stroke="1" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="41.870" cy="20.000" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 66.870,30.380 L 59.166,28.767 L 63.701,23.175 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">1</text></g><g transform="translate(148 185)" data-step="2"><use href="#grid"/><path d="M41.87,20c10.4,2.57,20.5,6.3,25,10.38" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M42,46.88c10.72,2.69,21.11,6.6,25.75,10.88" data-stroke="2" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42.000" cy="46.880" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 67.750,57.760 L 60.060,56.081 L 64.643,50.528 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">2</text></g><g transform="translate(280 185)" data-step="3"><use href="#grid"/><path d="M41.87,20c10.4,2.57,20.5,6.3,25,10.38" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M42,46.88c10.72,2.69,21.11,6.6,25.75,10.88" fill="none" stroke="#b7c1cd" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M36.5,75c15.71,4.49,30.95,11,37.75,18.12" data-stroke="3" fill="none" stroke="#0b55b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="36.500" cy="75.000" r="2.4" fill="#0b55b7" stroke="white" stroke-width=".5"/>
+<path class="arrowhead" d="M 74.250,93.120 L 66.680,90.962 L 71.602,85.707 Z" fill="#0b55b7" stroke="white" stroke-width=".45" paint-order="stroke"/>
+<text x="54" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0b55b7">3</text></g></svg>

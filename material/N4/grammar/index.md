@@ -1,0 +1,26 @@
+# Tata bahasa N4
+
+Pelajari berurutan. Pada setiap pelajaran, baca tabel struktur, tutup terjemahan untuk membaca lima contoh, lalu kerjakan latihan. Prasyarat dan kunci ditautkan ke setiap bab.
+
+1. [Bentuk potensial dan ～ことができる](01.md)
+2. [Bentuk pasif ～れる・～られる](02.md)
+3. [Kausatif dan izin ～せる・～させる](03.md)
+4. [Keinginan orang lain ～たがる dan ～てほしい](04.md)
+5. [Pengalaman ～たことがある](05.md)
+6. [Kewajiban dan ketidakharusan](06.md)
+7. [Memberi dan menerima ～あげる・～くれる・～もらう](07.md)
+8. [Bantuan ～てあげる・～てくれる・～てもらう](08.md)
+9. [Alasan yang dijelaskan ～ので／～から](09.md)
+10. [Tujuan tindakan ～に行く・～ために・～ように](10.md)
+11. [Perbandingan ～より・～ほど・～のほうが](11.md)
+12. [Dugaan dasar ～でしょう・～かもしれない](12.md)
+13. [Penampilan dan kabar ～そうだ](13.md)
+14. [Tiga syarat ～と・～たら・～なら](14.md)
+15. [Syarat ～ば dan konsesi ～ても](15.md)
+16. [Niat, keputusan, upaya ～つもり・～ことにする・～ようにする](16.md)
+17. [Klausa yang menerangkan kata benda](17.md)
+18. [Masih berlangsung, disiapkan, atau disesali ～てある・～ておく・～てしまう](18.md)
+19. [Waktu bersamaan dan perubahan ～ながら・～ようになる](19.md)
+20. [Kutipan dan penjelasan ～と言う・～と思う・～んです](20.md)
+21. [Percobaan, kebanyakan dan kemudahan ～てみる・～すぎる・～やすい／にくい](21.md)
+22. [Contoh tindakan dan alasan tambahan ～たり・～し](22.md)

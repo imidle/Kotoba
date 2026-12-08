@@ -1,0 +1,26 @@
+# Tata bahasa N5
+
+Pelajari berurutan. Pada setiap pelajaran, baca tabel struktur, tutup terjemahan untuk membaca lima contoh, lalu kerjakan latihan. Prasyarat dan kunci ditautkan ke setiap bab.
+
+1. [Topik dan kopula ～は～です](01.md)
+2. [Pertanyaan dan kata tanya ～か](02.md)
+3. [Penunjuk これ・それ・あれ と この・その・あの](03.md)
+4. [Kepunyaan dan kategori ～の](04.md)
+5. [Objek langsung ～を](05.md)
+6. [Lokasi, tujuan, dan waktu ～に・～で・～へ](06.md)
+7. [Keberadaan ある・いる dan identifikasi が](07.md)
+8. [Menyertakan dan membatasi ～と・～や・～も・～だけ](08.md)
+9. [Rentang ～から・～まで](09.md)
+10. [Kata kerja sopan ～ます・～ません・～ました](10.md)
+11. [Golongan kata kerja dan bentuk kamus](11.md)
+12. [Negatif biasa ～ない](12.md)
+13. [Bentuk ta dan negatif lampau](13.md)
+14. [Bentuk te dan penghubung tindakan](14.md)
+15. [Permintaan, izin, larangan ～てください・～てもいい・～てはいけない](15.md)
+16. [Proses dan keadaan ～ている](16.md)
+17. [Kata sifat -i](17.md)
+18. [Kata sifat -na serta negatif dan lampau kata benda](18.md)
+19. [Ajakan dan tawaran ～ませんか・～ましょう・～ましょうか](19.md)
+20. [Suka, mahir, ingin ～が好き・上手・欲しい・～たい](20.md)
+21. [Waktu relatif ～前に・～てから・～た後で](21.md)
+22. [Alasan dasar ～から dan hubungan ～が](22.md)
