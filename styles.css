@@ -448,3 +448,15 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Penanda kanji: pernah dicoba & sudah hafal */
+.kanji-marks { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.mark-check { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; background: var(--panel); color: var(--muted); font: inherit; font-size: 12px; font-weight: 800; padding: 7px 13px 7px 8px; cursor: pointer; }
+.mark-check:hover { border-color: var(--primary); color: var(--primary); }
+.mark-check[aria-checked='true'] { background: var(--primary-container); color: var(--on-primary-container); border-color: transparent; }
+.mark-box { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; border: 2px solid currentColor; font-style: normal; flex: none; }
+.mark-check[aria-checked='true'] .mark-box { background: var(--primary); border-color: var(--primary); color: var(--on-primary, #fff); }
+.mark-badges { display: inline-flex; gap: 3px; margin-top: 5px; vertical-align: middle; }
+.catalog-item .mark-badges { display: flex; }
+.mark-badge { display: grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--primary-container); color: var(--on-primary-container); font-style: normal; }
+.mark-badge.done { background: var(--primary); color: var(--on-primary, #fff); }

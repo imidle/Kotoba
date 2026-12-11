@@ -153,6 +153,20 @@ export async function request(path, input) {
           else profile.bookmarks.splice(index, 1);
           return publicProfile(profile);
         });
+      case '/api/kanji-mark':
+        if (!cardById.has(input.card) || !input.card.startsWith('k') || !['tried', 'memorized'].includes(input.key) || typeof input.value !== 'boolean') {
+          throw new InputError('Pilihan kanji tidak valid.');
+        }
+        return updateProfile(profile => {
+          profile.kanjiMarks ??= {};
+          const mark = { tried: false, memorized: false, ...profile.kanjiMarks[input.card] };
+          mark[input.key] = input.value;
+          if (input.key === 'memorized' && input.value) mark.tried = true;
+          if (input.key === 'tried' && !input.value) mark.memorized = false;
+          if (mark.tried || mark.memorized) profile.kanjiMarks[input.card] = mark;
+          else delete profile.kanjiMarks[input.card];
+          return publicProfile(profile);
+        });
       case '/api/deck/rate':
         if (!cardById.has(input.card) || !['known', 'again'].includes(input.mode)) {
           throw new InputError('Pilihan kartu tidak valid.');

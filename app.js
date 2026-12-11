@@ -43,6 +43,18 @@ const level = id => app.course.levels.find(entry => entry.id === id);
 const allLessons = () => app.course.levels.flatMap(entry => entry.lessons.map(lesson => ({ ...lesson, level: entry.id })));
 const lessonById = id => allLessons().find(lesson => lesson.id === id);
 const currentLevel = () => level(app.route.arg) ?? level(app.state.settings.level) ?? app.course.levels[0];
+const isKanji = card => /^k/.test(card?.id ?? '');
+const kanjiMark = id => app.state?.kanjiMarks?.[id] ?? { tried: false, memorized: false };
+function markBadges(id) {
+  const m = kanjiMark(id);
+  if (!m.tried && !m.memorized) return '';
+  return `<span class="mark-badges" aria-label="${m.memorized?'Sudah hafal':'Pernah dicoba'}">${m.tried?`<i class="mark-badge" title="Pernah dicoba">${icon('check',10)}</i>`:''}${m.memorized?`<i class="mark-badge done" title="Sudah hafal">${icon('check',10)}</i>`:''}</span>`;
+}
+function marksMarkup(card) {
+  const m = kanjiMark(card.id);
+  const row = (key,label,on) => `<button type="button" class="mark-check" role="checkbox" aria-checked="${on}" data-action="kanji-mark" data-card="${card.id}" data-key="${key}"><i class="mark-box">${on?icon('check',13):''}</i><span>${label}</span></button>`;
+  return `<div class="kanji-marks" id="kanji-marks" role="group" aria-label="Status belajar kanji">${row('tried','Pernah dicoba',m.tried)}${row('memorized','Sudah hafal',m.memorized)}</div>`;
+}
 const activeResume = (kind,key) => app.state.ongoing.find(record => record.kind === kind && record.key === key);
 
 let staticApi;
@@ -153,7 +165,7 @@ function daily() {
     </section>
     <section class="panel panel-pad daily-kanji">
       <div class="panel-head"><h2>Kanji pilihan</h2>${icon('sparkles',18)}</div>
-      <div class="kanji-feature"><span class="kanji-tile jp" lang="ja">${featured.symbol}</span><div><strong>${clean(featured.meaning)}</strong><p>${clean(featured.word)} · ${featured.strokes} goresan</p></div></div>
+      <div class="kanji-feature"><span class="kanji-tile jp" lang="ja">${featured.symbol}</span><div><strong>${clean(featured.meaning)}</strong><p>${clean(featured.word)} · ${featured.strokes} goresan</p>${markBadges(featured.id)}</div></div>
       ${act('card','Lihat urutan goresan','arrow','small-link',`data-card="${featured.id}"`)}
     </section>
     <section class="panel panel-pad stat-panel">
@@ -293,7 +305,7 @@ function catalogDoc(row) {
 }
 function catalogCard(row) {
   return `<button type="button" data-action="card" data-card="${row.id}" class="panel catalog-item">
-    <span class="iconbox jp" lang="ja">${row.symbol.length<3?clean(row.symbol):icon('book',17)}</span><span class="grow"><strong>${lang(row.symbol)} ${row.reading?`<small>${lang(row.reading)}</small>`:''}</strong><small>${clean(row.meaning)}${row.strokes?' · '+row.strokes+' goresan':''}</small></span>${icon('chevron',15)}
+    <span class="iconbox jp" lang="ja">${row.symbol.length<3?clean(row.symbol):icon('book',17)}</span><span class="grow"><strong>${lang(row.symbol)} ${row.reading?`<small>${lang(row.reading)}</small>`:''}</strong><small>${clean(row.meaning)}${row.strokes?' · '+row.strokes+' goresan':''}</small>${isKanji(row)?markBadges(row.id):''}</span>${icon('chevron',15)}
   </button>`;
 }
 function libraryMarkup() {
@@ -391,6 +403,7 @@ function paintCard(card,view='stroke') {
     ${card.token?`<p class="detail-text"><strong>Kosakata</strong> ${lang(card.token)}</p>`:''}
     ${card.example?`<p class="detail-text"><strong>Contoh</strong> ${lang(card.example)}${card.translation?'<br>'+clean(card.translation):''}</p>`:''}
     ${card.forms && card.forms!=='—'?`<p class="detail-text"><strong>Bentuk</strong> ${lang(card.forms)}</p>`:''}
+    ${isKanji(card)?marksMarkup(card):''}
     ${card.svg?`<div class="chips tabs" aria-label="Goresan dan menulis">
       <button class="chip" type="button" data-action="stroke-tab" data-view="stroke" aria-pressed="${view==='stroke'}">Diagram goresan</button>
       <button class="chip" type="button" data-action="stroke-tab" data-view="write" aria-pressed="${view==='write'}">Coba menulis</button></div>${pictureCards(card,view)}`:''}
@@ -714,6 +727,14 @@ const handlers={
     await render();
   },
   async card(el) { paintCard(await request('/api/cards/'+encodeURIComponent(el.dataset.card))); },
+  async 'kanji-mark'(el) {
+    const id=el.dataset.card, key=el.dataset.key;
+    app.state=await request('/api/kanji-mark',{card:id,key,value:el.getAttribute('aria-checked')!=='true'});
+    const zone=dialog.querySelector('#kanji-marks');
+    if (zone) zone.outerHTML=marksMarkup({id});
+    if (['home','learn'].includes(app.route.name)) await render();
+    else if (app.route.name==='library') await loadCatalog();
+  },
   'stroke-tab'(el) { paintCard(app.detail,el.dataset.view); },
   erase() {
     const canvas=dialog.querySelector('canvas');

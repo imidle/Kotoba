@@ -164,7 +164,7 @@ export function publicProfile(profile, date = today()) {
   const attempts = Object.values(profile.attempts).sort((a, b) => b.created - a.created);
   return {
     settings: profile.settings, xp: profile.xp, xpToday, streak, week, progress: profile.progress,
-    bookmarks: profile.bookmarks,
+    bookmarks: profile.bookmarks, kanjiMarks: profile.kanjiMarks ?? {},
     due: Object.values(profile.cards).filter(card => card.due <= date).length,
     reviewed: Object.keys(profile.cards).length,
     mistakeCount: Object.keys(profile.mistakes).length,
