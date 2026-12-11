@@ -149,6 +149,25 @@ export function rateCard(profile, id, mode, date = today()) {
   return update;
 }
 
+export function kanjiDailyEdit(profile, input, date = today()) {
+  const daily = profile.kanjiDaily ??= { mode: 'manual', date, ids: {} };
+  if (daily.mode === 'auto' && daily.date !== date) daily.ids = {};
+  if (input.action === 'toggle') {
+    if (!cardById.has(input.card) || !input.card.startsWith('k')) throw new InputError('Pilihan kanji tidak valid.');
+    if (daily.ids[input.card]) delete daily.ids[input.card];
+    else daily.ids[input.card] = true;
+  } else if (input.action === 'reset') {
+    daily.ids = {};
+  } else if (input.action === 'mode') {
+    if (!['manual', 'auto'].includes(input.mode)) throw new InputError('Mode reset tidak tersedia.');
+    daily.mode = input.mode;
+  } else {
+    throw new InputError('Aksi rute harian tidak valid.');
+  }
+  daily.date = date;
+  return publicProfile(profile, date);
+}
+
 export function publicProfile(profile, date = today()) {
   const xpToday = profile.days[date] ?? 0;
   let day = xpToday ? date : dayOffset(date, -1);
@@ -165,6 +184,7 @@ export function publicProfile(profile, date = today()) {
   return {
     settings: profile.settings, xp: profile.xp, xpToday, streak, week, progress: profile.progress,
     bookmarks: profile.bookmarks, kanjiMarks: profile.kanjiMarks ?? {},
+    kanjiDaily: (kd => ({ mode: kd.mode, ids: kd.mode === 'auto' && kd.date !== date ? {} : kd.ids }))(profile.kanjiDaily ?? { mode: 'manual', date, ids: {} }),
     due: Object.values(profile.cards).filter(card => card.due <= date).length,
     reviewed: Object.keys(profile.cards).length,
     mistakeCount: Object.keys(profile.mistakes).length,

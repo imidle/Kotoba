@@ -1,6 +1,6 @@
 import {
   curriculum, documents, cardById, flashcards, InputError, makeAttempt,
-  publicAttempt, finishAttempt, feedback, publicProfile, cardList, rateCard,
+  publicAttempt, finishAttempt, feedback, publicProfile, cardList, rateCard, kanjiDailyEdit,
 } from './course.js';
 import { readProfile, updateProfile } from './browser-store.js';
 
@@ -153,6 +153,8 @@ export async function request(path, input) {
           else profile.bookmarks.splice(index, 1);
           return publicProfile(profile);
         });
+      case '/api/kanji-daily':
+        return updateProfile(profile => kanjiDailyEdit(profile, input));
       case '/api/kanji-mark':
         if (!cardById.has(input.card) || !input.card.startsWith('k') || !['tried', 'memorized'].includes(input.key) || typeof input.value !== 'boolean') {
           throw new InputError('Pilihan kanji tidak valid.');

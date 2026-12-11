@@ -47,13 +47,28 @@ const isKanji = card => /^k/.test(card?.id ?? '');
 const kanjiMark = id => app.state?.kanjiMarks?.[id] ?? { tried: false, memorized: false };
 function markBadges(id) {
   const m = kanjiMark(id);
-  if (!m.tried && !m.memorized) return '';
-  return `<span class="mark-badges" aria-label="${m.memorized?'Sudah hafal':'Pernah dicoba'}">${m.tried?`<i class="mark-badge" title="Pernah dicoba">${icon('check',10)}</i>`:''}${m.memorized?`<i class="mark-badge done" title="Sudah hafal">${icon('check',10)}</i>`:''}</span>`;
+  const today = !!dailyIds()[id];
+  if (!m.tried && !m.memorized && !today) return '';
+  return `<span class="mark-badges" aria-label="${m.memorized?'Sudah hafal':'Pernah dicoba'}">${today?`<i class="mark-badge today" title="Ditulis hari ini">${icon('edit',10)}</i>`:''}${m.tried?`<i class="mark-badge" title="Pernah dicoba">${icon('check',10)}</i>`:''}${m.memorized?`<i class="mark-badge done" title="Sudah hafal">${icon('check',10)}</i>`:''}</span>`;
+}
+const dailyIds = () => app.state?.kanjiDaily?.ids ?? {};
+function dailyRouteMarkup() {
+  const { mode } = app.state.kanjiDaily;
+  const count = Object.keys(dailyIds()).length;
+  const modeBtn = (value,label) => `<button type="button" class="chip" data-action="kanji-daily-mode" data-mode="${value}" aria-pressed="${mode===value}">${label}</button>`;
+  return `<section class="panel daily-route" id="daily-route" aria-label="Rute harian kanji">
+    <div class="daily-route-info"><strong>${icon('route',16)} Rute harian kanji</strong>
+      <small>${count ? `${count} kanji sudah ditulis hari ini.` : 'Belum ada kanji yang ditandai hari ini.'} ${mode==='auto' ? 'Reset otomatis saat ganti hari.' : 'Centang tetap sampai kamu tekan Reset.'}</small></div>
+    <div class="daily-route-actions"><div class="chips" role="group" aria-label="Mode reset">${modeBtn('manual','Reset manual')}${modeBtn('auto','Reset otomatis')}</div>
+      ${act('kanji-daily-reset','Reset','refresh','button outline',count?'':'disabled')}</div>
+  </section>`;
 }
 function marksMarkup(card) {
   const m = kanjiMark(card.id);
   const row = (key,label,on) => `<button type="button" class="mark-check" role="checkbox" aria-checked="${on}" data-action="kanji-mark" data-card="${card.id}" data-key="${key}"><i class="mark-box">${on?icon('check',13):''}</i><span>${label}</span></button>`;
-  return `<div class="kanji-marks" id="kanji-marks" role="group" aria-label="Status belajar kanji">${row('tried','Pernah dicoba',m.tried)}${row('memorized','Sudah hafal',m.memorized)}</div>`;
+  const today = !!dailyIds()[card.id];
+  const daily = `<button type="button" class="mark-check" role="checkbox" aria-checked="${today}" data-action="kanji-daily-toggle" data-card="${card.id}"><i class="mark-box">${today?icon('check',13):''}</i><span>Ditulis hari ini</span></button>`;
+  return `<div class="kanji-marks" id="kanji-marks" role="group" aria-label="Status belajar kanji">${row('tried','Pernah dicoba',m.tried)}${row('memorized','Sudah hafal',m.memorized)}${daily}</div>`;
 }
 const activeResume = (kind,key) => app.state.ongoing.find(record => record.kind === kind && record.key === key);
 
@@ -314,6 +329,7 @@ function libraryMarkup() {
   const displaySearch=kind!=='disimpan';
   return `<div class="content-width appearing">${section('Pustaka','Telusuri materi, cari bacaan dan arti kata, atau buka diagram goresan.')}
     <nav class="tabs chips" aria-label="Kategori pustaka">${libTabs.map(([key,label])=>`<a href="#/library/${key}" class="chip ${kind===key?'active':''}" ${kind===key?'aria-current="page"':''}>${label}</a>`).join('')}</nav>
+    ${kind==='kanji'?dailyRouteMarkup():''}
     ${displaySearch?`<div class="catalog-filters"><div class="search-wrap">${icon('search',18)}<input id="catalog-search" class="field search-field" value="${clean(app.catalog.q)}" autocomplete="off" aria-label="Cari pustaka" placeholder="${kind==='dokumen'?'Cari judul materi':'Cari huruf, bacaan, atau arti'}"></div>
       ${['kanji','kosakata'].includes(kind)?`<select class="select" id="catalog-level" aria-label="Filter level"><option value="">Semua level</option>${Object.entries(levelNames).filter(([key])=>key!=='pre'||kind==='kanji').map(([key,label])=>`<option value="${key}" ${key===app.catalog.level?'selected':''}>${label}</option>`).join('')}</select>`:''}
       </div>`:''}
@@ -631,6 +647,14 @@ function repaintQuiz() {
     else now.addEventListener('loadedmetadata',resume,{once:true});
   }
 }
+async function refreshDaily(cardId) {
+  const zone=dialog.querySelector('#kanji-marks');
+  if (zone&&cardId) zone.outerHTML=marksMarkup({id:cardId});
+  const bar=document.querySelector('#daily-route');
+  if (bar) bar.outerHTML=dailyRouteMarkup();
+  if (['home','learn'].includes(app.route.name)) await render();
+  else if (app.route.name==='library'&&app.catalog.key==='kanji') await loadCatalog();
+}
 async function changeSetting(key,value,silent=false) {
   app.state=await request('/api/settings',{[key]:key==='goal'?Number(value):value});
   chrome();
@@ -734,6 +758,19 @@ const handlers={
     if (zone) zone.outerHTML=marksMarkup({id});
     if (['home','learn'].includes(app.route.name)) await render();
     else if (app.route.name==='library') await loadCatalog();
+  },
+  async 'kanji-daily-toggle'(el) {
+    const id=el.dataset.card;
+    app.state=await request('/api/kanji-daily',{action:'toggle',card:id});
+    await refreshDaily(id);
+  },
+  async 'kanji-daily-reset'() {
+    app.state=await request('/api/kanji-daily',{action:'reset'});
+    await refreshDaily(); info('Rute harian direset.');
+  },
+  async 'kanji-daily-mode'(el) {
+    app.state=await request('/api/kanji-daily',{action:'mode',mode:el.dataset.mode});
+    await refreshDaily(); info(el.dataset.mode==='auto'?'Reset otomatis tiap hari.':'Reset manual.');
   },
   'stroke-tab'(el) { paintCard(app.detail,el.dataset.view); },
   erase() {
